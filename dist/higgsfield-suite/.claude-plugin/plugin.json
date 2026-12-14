@@ -1,0 +1,17 @@
+{
+  "name": "higgsfield-suite",
+  "version": "4.1.0",
+  "description": "Higgsfield production system: an orchestrator skill that routes every request to 11 specialist skills and agents (film, characters, image, marketing/UGC, brand graphics, shorts/social, VFX/edit, audio, agentic, prompt engineering, weekly updater). Never generates without approval.",
+  "author": {
+    "name": "Higgsfield Suite"
+  },
+  "keywords": [
+    "higgsfield",
+    "video",
+    "image",
+    "ugc",
+    "ads",
+    "film",
+    "prompts"
+  ]
+}

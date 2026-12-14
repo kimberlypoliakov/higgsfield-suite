@@ -1,0 +1,14 @@
+{
+  "name": "higgsfield-suite",
+  "owner": {
+    "name": "Higgsfield Suite"
+  },
+  "plugins": [
+    {
+      "name": "higgsfield-suite",
+      "source": "./dist/higgsfield-suite",
+      "description": "Higgsfield production system: an orchestrator skill that routes every request to 11 specialist skills and agents (film, characters, image, marketing/UGC, brand graphics, shorts/social, VFX/edit, audio, agentic, prompt engineering, weekly updater). Never generates without approval.",
+      "version": "4.1.0"
+    }
+  ]
+}

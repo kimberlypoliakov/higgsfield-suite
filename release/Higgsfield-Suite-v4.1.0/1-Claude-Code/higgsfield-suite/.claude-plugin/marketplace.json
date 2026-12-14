@@ -1,0 +1,14 @@
+{
+  "name": "higgsfield-suite",
+  "owner": {
+    "name": "Higgsfield Suite"
+  },
+  "plugins": [
+    {
+      "name": "higgsfield-suite",
+      "source": "./",
+      "description": "Higgsfield production suite: conductor + 11 specialist skills and 12 agents.",
+      "version": "4.1.0"
+    }
+  ]
+}
