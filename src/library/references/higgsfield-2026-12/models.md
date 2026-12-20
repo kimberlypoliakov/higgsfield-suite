@@ -1,6 +1,6 @@
-# Higgsfield model catalog — snapshot 2026-12-13
+# Higgsfield model catalog — snapshot 2026-12-20 (video 76, image 64 models)
 
-> **See also `MODEL-GUIDE.md`** — why each of the 71 video / 59 image models is the best pick, with prices.
+> **See also `MODEL-GUIDE.md`** — why each of the 76 video / 64 image models is the best pick, with prices.
 
 Pulled live from the Higgsfield MCP (`models_explore`). Model ids are the exact
 `model` values for `generate_video` / `generate_image`. Catalogs change: before a
@@ -30,6 +30,28 @@ against this file.
 
 ### Seedance 2.5 Flash — `seedance_2_5_flash`
 Same modes as 2.5, 4–30 s, **480p/720p only**. Cheap blocking / iteration passes.
+
+### Seedance 2.6 — `seedance_2_6` (opt-in; `auto` is still Seedance 2.5) — added 2026-12-20
+- Catalog `purpose`: "Only when the user asks for Seedance 2.6". Source: https://higgsfield.ai/blog/seedance-2-6-on-higgsfield (2026-12-18), changelog 2026-12-18.
+- Modes `t2v` · `omni_reference` · `video_edit` · `video_extension` (`extension_mode: forward|backward`). Duration 4–30 s, 720p/1080p/4k (default 720p), `generate_audio` default true, `bitrate_mode: standard|high`, aspect auto/21:9/16:9/4:3/1:1/3:4/9:16.
+- Media roles like 2.5: `start_image`, `end_image`, `image_references`, `video_references`, `audio_references`. Up to 50 refs (30 images, 10 videos, 10 audio) per the blog.
+- Live quote 2026-12-20, 10 s 16:9: **70 / 160 / 280 credits at 720p / 1080p / 4k** (blog: 80 at 720p on Dec 18; trust the live quote).
+- ByteDance claims (not tested by us, UNVERIFIED): better prompt following for action + camera + dialogue sequences, steadier fast motion, better edit/extend.
+
+### Seedance 2.6 Flash — `seedance_2_6_flash` — added 2026-12-20
+Same modes as 2.6, 4–30 s, **720p/1080p** (2.5 Flash was 480/720p), up to 20 refs (10 images, 5 videos, 5 audio) per the blog. Live quote 10 s 16:9: **30 credits at 1080p** (blog: about 62–67% cheaper than 2.6).
+
+### Kling 4.5 Preview — `kling_4_5_preview` — added 2026-12-20
+- Catalog `purpose`: "Only for an anime video from text alone, or when the user asks for Kling 4.5." Sources: https://higgsfield.ai/blog/kling-4-5-on-higgsfield (2026-12-14), changelog 12-14 and 12-17 (Reference mode, up to 6 images mentioned with `@`; the blog says up to 10 refs, so use the live schema).
+- Duration **3–45 s**, `resolution: 480p|1080p` (default 1080p), `draft: true` + `draft_job_id` (480p draft, then render at 1080p), `prompt_mode: director|precision`, `batch_size`. Media roles: `start_image`, `end_image`, `image_references`. No video refs, no video edit, no 4K (use Kling 4.0 for those). Native audio.
+- Live quote 10 s 16:9: **25 credits at 1080p (2.5/s), 10 credits as 480p draft**. Blog: 45 s draft 45, 45 s 1080p 112.5.
+- Strong in anime action and long multi-shot prompts with per-shot time ranges; weaker in realism/CG (blog, vendor view).
+
+### Muse Video 2 — `muse_video_2_0` (Meta) — added 2026-12-20
+Modes `generate | video_edit | video_extend`, 4–30 s, **720p only**, sound always on, aspect 16:9/9:16/4:3/3:4/1:1/21:9; refs up to 20 images, 5 videos, 5 audio (blog). Strong at acting and dialogue, weak at action and object handling (vendor blog). **Promo price 1 credit/s until 2026-12-22** (live quote 10 s = 10 credits); expect a higher price afterwards. Source https://higgsfield.ai/blog/muse-2-0-on-higgsfield.
+
+### Anime Studio — `animation_studio_video` — added 2026-12-20
+Dedicated anime video model of the Anime Studio tool (`/anime-studio`, MCP `/anime`). 3–45 s, 480p (default) or 1080p, `fps` 8/12/16/24, `style` (31 anime styles), `palette`, `tempo`, `direction` (genre), `language` (ja default; en), sound on, batch 1–4, `draft_job_id`, aspect 16:9/9:16/1:1/4:3/3:4/21:9. Refs: `start_image`, `end_image`, `image_references` (up to 10). Live quote 10 s 1080p 16:9: **25 credits**. Workflow digest: `workflows/anime-studio.md`.
 
 ### Seedance 2.0 / 2.0 Mini — NOT USED
 Still in the catalog (`seedance_2_0`, `seedance_2_0_mini`) but this skill never uses them: always Seedance 2.5 (or 2.5 Flash for cheap passes).
@@ -130,6 +152,9 @@ video_extend, ≤50 image refs, ≤10 videos. `wan2_7`: audio-synced, 2–15 s.
 | Model id | Use (per Higgsfield's own routing `purpose`) |
 |---|---|
 | `gpt_image_2_6` (= image `auto`) | **Default** image model: photos, product shots, edits, exact text, design; also native GIF/SVG. quality up to `max`, 1k/2k/4k, ≤16 refs, transparent bg. Used by Higgsfield for **Realism character sheets (16:9, 2K)**. |
+| `muse_image_2_0` | Meta Muse Image 2 (added 2026-12-20): text-to-image, Edit (1 image), Composition (2–10 refs), 1k/2k PNG, batch 1–4; strong at faithful edits, weak with very short prompts. Live quote 2k ≈ 0.25 credit. |
+| `nano_banana_3_layer_separation` | Nano Banana 3 Layer Separation (added 2026-12-20): splits an image into `layer_count` layers, 1k/2k/4k. Not yet read in detail. |
+| `animation_studio_image`, `animation_studio_location`, `animation_studio_prop` | Anime Cast / Locations / Props of Anime Studio (31 anime styles, 1k/2k/4k). Used inside the Anime Studio workflow. |
 | `soul_2` | New photoreal person from text (influencer, editorial, fashion portrait); **character faces** for Realism/90s. 3:4. `style_id` from Soul presets, `soul_id` for trained identity. Not for edits or keeping a face from a ref. |
 | `seedream_5_5` | **Character sheets** (non-Realism styles), outfits, and edits of a supplied image that must keep everything untargeted unchanged, incl. face edits on real photos. 1k–4k, transparent PNG. |
 | `nano_banana_3` | 8K, SVG, transparency, ≤14 image refs + ≤10 **video refs**, masked edits (white edits/black keeps). |

@@ -80,6 +80,7 @@
 /ai-voice-generator
 /ai-voice-over
 /ai-wallpaper-generator
+/anime-studio-intro
 /announcing-magi-2
 /app-builder-intro
 /arena
@@ -210,9 +211,15 @@
 /image-to-video-ai
 /isekai-intro
 /kaigen-intro
+/kling
 /kling-4-0-intro
 /kling-intro
+/kling-o1-image
 /kling-o1-intro
+/kling-o1-video
+/kling/3
+/kling/4
+/kling/4-5
 /ko/kling-3.0
 /ko/soul-intro
 /licences/hol-ro-1.0
@@ -228,6 +235,8 @@
 /marketing-studio-intro
 /mcp
 /meet-reelmagic-your-new-ai-film-studio
+/meta-muse/image-2
+/meta-muse/video-2
 /minimax/h3
 /miracle
 /mixed-media
@@ -271,8 +280,12 @@
 /remove-text-from-image
 /remove-text-from-video
 /script-to-video
+/seedance
 /seedance-2-5
 /seedance-intro
+/seedance/2-0
+/seedance/2-5
+/seedance/2-6
 /seedance/2.0
 /seedance/2.0-b
 /seedance/2.5
@@ -314,6 +327,7 @@
 /start/katana
 /start/magi-2-intro
 /start/mangaka
+/start/muse
 /start/playable
 /start/playable-ads
 /start/shorts-studio

@@ -22,6 +22,7 @@ Rules: browse and quote with free tools (get_presets, models_explore, estimate_*
 | Video | Upscale video | `upscale_video` | video-tools.md |
 | Video | Seedance 2.5 Draft | `estimate_video_cost` -> `generate_video` (480p draft) | video-tools.md |
 | Video | Genjutsu / Genjutsu Styles | `get_presets source:'genjutsu'` -> `generate_video` (hf_mult_*) | genjutsu.md, video-tools.md |
+| Video | Anime Studio (`/anime-studio`, MCP `/anime`) | `get_preset_instructions /anime-studio` (+ references), models `animation_studio_*` | workflows/anime-studio.md |
 | Video | Isekai | `get_presets` isekai, model `cameo` | isekai.md |
 | Video | Katana | Katana workflow, `show_result action:'katana'` | katana.md |
 | Video | Enhance video | `get_preset_instructions` enhance | enhance-video.md, enhance-video-brief.md |

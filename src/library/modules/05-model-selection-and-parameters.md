@@ -30,6 +30,7 @@
 | העתקת תנועה מווידאו לדמויות | **Genjutsu** (`hf_mult_motion_control`) | Kling 3.0 Motion Control | |
 | המשך טייק מאושר | **Seedance 2.5** `video_extension` | Gemini Omni Flash 1.2 `extend`, FLUX 3 continuation | |
 | תיקון שכבה אחת בטייק טוב | **Seedance 2.5** `video_edit` (באתר: 480p–720p בלבד; זול: Seedance 2.5 Flash Edit) | Kling 4.0 `video-edit`, Editing Room | סעיף 7.5 |
+| אנימה עם קאסט קבוע / טייק אנימה ארוך | **Anime Studio** (`animation_studio_video`) | Kling 4.5 Preview (`kling_4_5_preview`, עד 45s, טיוטה 480p) | נוספו 2026-12-20. Seedance 2.6 (`seedance_2_6`) זמין, אך נבחר רק כשמבקשים אותו; ברירת המחדל נשארת 2.5 |
 | בלוקינג/איטרציה זולה | **Seedance 2.5 Flash** 480p | Kling 4.0 Flash, MAGI-2 | |
 | תקציב נמוך עם אודיו נייטיב | **MAGI-2** (1080p) | Wan 3.0 | |
 

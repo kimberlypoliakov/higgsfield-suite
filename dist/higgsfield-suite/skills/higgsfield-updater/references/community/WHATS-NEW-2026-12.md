@@ -1,6 +1,18 @@
-# WHAT'S NEW — Higgsfield, checked 2026-12-13
+# WHAT'S NEW — Higgsfield, checked 2026-12-20
 
 Primary source: the official changelog, https://higgsfield.ai/creator-hub/changelog (recent) and https://higgsfield.ai/creator-hub/changelog/2026-MM (monthly). The same feed is at https://higgsfield.ai/whats-new . Months Aug–Dec 2026 were read. Blog posts are cited where they add specs.
+
+## 0. Since 2026-12-13 (read 2026-12-20)
+- **12-19** **Anime Studio** (script/manga/idea → anime scenes 3–45 s with sound; Anime Cast designs characters; MCP `/anime`). Models `animation_studio_video/_image/_location/_prop`. https://higgsfield.ai/blog/meet-higgsfield-anime-studio ; workflows/anime-studio.md
+- **12-18** **Seedance 2.6** and **2.6 Flash** (ByteDance, announced Dec 16): 4–30 s, up to 4K (Flash 1080p), up to 50 refs (Flash 20), edit and extend. Opt-in; `auto` still routes to Seedance 2.5. https://higgsfield.ai/blog/seedance-2-6-on-higgsfield
+- **12-17** **Kling 4.5 Preview** gets Reference mode (up to 6 images, mentioned with `@`). https://higgsfield.ai/creator-hub/changelog
+- **12-16** **Muse Video 2 / Muse Image 2** (Meta; Arena codename "Black Swan"). Promo 1 credit/s for video until Dec 22. https://higgsfield.ai/blog/muse-2-0-on-higgsfield · **Happy Wan Prime 4K** with optional HDR.
+- **12-15** **Higgsfield Runtime Sakuga**: 96-hour AI animation hackathon, $200K, submissions closed Dec 19 23:00 UTC. https://higgsfield.ai/creator-hub/changelog
+- **12-14** **Kling 4.5 Preview**: 3–45 s, multi-shot, native audio, 480p Draft then 1080p. https://higgsfield.ai/blog/kling-4-5-on-higgsfield
+- **12-12** **Mirelo SFX 2.0** (Audio): video-to-audio, adds effects, ambience and music to an uploaded video. https://higgsfield.ai/creator-hub/changelog
+- Also in the catalog (no changelog line read): `nano_banana_3_layer_separation`.
+- New `/generate` routes: `/anime-studio-intro`, `/kling` (+`/kling/3`, `/kling/4`, `/kling/4-5`, `/kling-o1-*`), `/seedance` (+`/seedance/2-0`, `2-5`, `2-6`), `/meta-muse/image-2`, `/meta-muse/video-2`, `/start/muse`.
+- Contest dates in section B (Prompt Battle, $2M workshop, Runtime Contest) are now past.
 
 ## A. Status of the items already on our list
 | Item | Status | Date / source |

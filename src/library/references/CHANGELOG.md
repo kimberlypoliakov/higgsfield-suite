@@ -1,5 +1,13 @@
 # CHANGELOG — Higgsfield Suite
 
+## v4.2.0 — 2026-12-20 (weekly update: Seedance 2.6, Kling 4.5, Muse 2, Anime Studio)
+- Live catalog (free `models_explore`): 76 video (+5) and 64 image (+5) models. New: `seedance_2_6`, `seedance_2_6_flash`, `kling_4_5_preview`, `muse_video_2_0`, `animation_studio_video`; image `muse_image_2_0`, `nano_banana_3_layer_separation`, `animation_studio_image/location/prop`.
+- Free price quotes (10 s, 16:9): Seedance 2.6 70/160/280 credits (720p/1080p/4k), 2.6 Flash 30 (1080p), Kling 4.5 Preview 25 (1080p) and 10 (480p draft), Muse Video 2 10 (promo to Dec 22), Anime Studio 25 (1080p). Price ladder and TL;DR in MODEL-GUIDE updated.
+- Seedance 2.6 is opt-in only; `auto` and all defaults stay Seedance 2.5.
+- New digest `workflows/anime-studio.md`; SYSTEM-MAP, WHATS-NEW (Dec 12–19 items), blog-digest (16 new posts) and the `/generate` route baseline (359 routes) refreshed.
+- Module 05 model matrix: one row for Anime Studio / Kling 4.5.
+- `learnings/LEARNINGS.md` still empty; nothing promoted. CORE-RULES untouched.
+
 ## v4.1.0 — 2026-12-14 (public release: course content rewritten)
 - All 15 Academy course notes (courses folder) rewritten as our own technique notes. No instructor prompts or near-verbatim passages; each file links to higgsfield.ai/academy.
 - Removed the lessons folder (163 captured lesson pages with original prompts) and the references to it from the skills.
