@@ -1,6 +1,6 @@
-# Higgsfield model catalog — snapshot 2026-12-20 (video 76, image 64 models)
+# Higgsfield model catalog — snapshot 2026-12-27 (video 77, image 64 models)
 
-> **See also `MODEL-GUIDE.md`** — why each of the 76 video / 64 image models is the best pick, with prices.
+> **See also `MODEL-GUIDE.md`** — why each of the 77 video / 64 image models is the best pick, with prices.
 
 Pulled live from the Higgsfield MCP (`models_explore`). Model ids are the exact
 `model` values for `generate_video` / `generate_image`. Catalogs change: before a
@@ -49,6 +49,9 @@ Same modes as 2.6, 4–30 s, **720p/1080p** (2.5 Flash was 480/720p), up to 20 r
 
 ### Muse Video 2 — `muse_video_2_0` (Meta) — added 2026-12-20
 Modes `generate | video_edit | video_extend`, 4–30 s, **720p only**, sound always on, aspect 16:9/9:16/4:3/3:4/1:1/21:9; refs up to 20 images, 5 videos, 5 audio (blog). Strong at acting and dialogue, weak at action and object handling (vendor blog). **Promo price 1 credit/s until 2026-12-22** (live quote 10 s = 10 credits); expect a higher price afterwards. Source https://higgsfield.ai/blog/muse-2-0-on-higgsfield.
+
+### Higgsfield Genkai — `genkai_video` — added 2026-12-27
+Video-to-video: redraws your own 3–44 s video as an anime film (same action and timing, by Kling 4.5). 480p draft or 1080p, up to 10 image refs, keeps or regenerates sound. See workflows/genkai.md.
 
 ### Anime Studio — `animation_studio_video` — added 2026-12-20
 Dedicated anime video model of the Anime Studio tool (`/anime-studio`, MCP `/anime`). 3–45 s, 480p (default) or 1080p, `fps` 8/12/16/24, `style` (31 anime styles), `palette`, `tempo`, `direction` (genre), `language` (ja default; en), sound on, batch 1–4, `draft_job_id`, aspect 16:9/9:16/1:1/4:3/3:4/21:9. Refs: `start_image`, `end_image`, `image_references` (up to 10). Live quote 10 s 1080p 16:9: **25 credits**. Workflow digest: `workflows/anime-studio.md`.

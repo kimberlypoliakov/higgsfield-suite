@@ -2,6 +2,7 @@
 /about
 /academy
 /academy-webinar-290926
+/academy/kaye-creatives-creator-playbook
 /accept-invitation
 /ad-multiplier
 /add-text-to-video
@@ -167,6 +168,8 @@
 /earn
 /enterprise
 /enterprise-help-center
+/enterprise-use-agreement
+/epidemic-sfx-intro
 /explainer-intro
 /explore
 /faceless-studio-intro
@@ -228,6 +231,7 @@
 /licences/owl-p-nl-1.0
 /magi
 /magi-2-intro
+/magi/2
 /mangaka
 /mangaka-intro
 /manus
@@ -254,6 +258,7 @@
 /nano-banana/3
 /newsletter
 /nyc-ads-studio
+/oauth/connect
 /ooak
 /payment
 /photoshop-plugin
@@ -279,6 +284,7 @@
 /remove-object-from-video
 /remove-text-from-image
 /remove-text-from-video
+/roblox-studio-intro
 /script-to-video
 /seedance
 /seedance-2-5
@@ -319,13 +325,14 @@
 /start
 /start/agent
 /start/agent-test
+/start/anime-studio
 /start/arena
 /start/edit-image
 /start/genjutsu
+/start/genkai
 /start/imagine
 /start/isekai
 /start/katana
-/start/magi-2-intro
 /start/mangaka
 /start/muse
 /start/playable
@@ -352,8 +359,11 @@
 /video-to-video
 /voice-cloning
 /wan
+/wan-3
+/wan-3-0
 /wan-ai-video
 /wan-animate-ai-video
+/wan/3
 /welcome-quiz
 /what-is-higgsfield-ai
 /whats-new

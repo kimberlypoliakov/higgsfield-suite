@@ -1,6 +1,15 @@
-# WHAT'S NEW — Higgsfield, checked 2026-12-20
+# WHAT'S NEW — Higgsfield, checked 2026-12-27
 
 Primary source: the official changelog, https://higgsfield.ai/creator-hub/changelog (recent) and https://higgsfield.ai/creator-hub/changelog/2026-MM (monthly). The same feed is at https://higgsfield.ai/whats-new . Months Aug–Dec 2026 were read. Blog posts are cited where they add specs.
+
+## 00. Since 2026-12-20 (read 2026-12-27)
+- **12-21** **Sound Effects** skill for Supercomputer and the Higgsfield MCP: adds sound effects to a finished video (see workflows/sfx.md). https://higgsfield.ai/creator-hub/changelog
+- **12-21** **FLUX.3 Upscaler** now handles clips up to 60 s (was 20 s). https://higgsfield.ai/creator-hub/changelog
+- **12-21** Claude Opus 5.6 and Sonnet 5.6 added to Supercomputer. https://higgsfield.ai/creator-hub/changelog
+- **12-20** Arena adds a **Code to Video (LLM)** category. https://higgsfield.ai/creator-hub/changelog
+- **Genkai** (video to anime, model `genkai_video`, first seen in the live catalog 12-27; no changelog line read). workflows/genkai.md
+- **Arena Zero Contest** (opened 12-23): $50,000 for one original 5–15 min episode set in the Arena Zero world, solo or teams of up to 4, made on Higgsfield; closes **2027-01-06 22:00 UTC**; prompts and generation history become public. https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original
+- New `/generate` routes: `/start/anime-studio`, `/start/genkai`, `/magi/2`, `/wan-3`, `/wan-3-0`, `/wan/3`, `/roblox-studio-intro`, `/epidemic-sfx-intro`, `/oauth/connect`, `/academy/kaye-creatives-creator-playbook`, `/enterprise-use-agreement` (369 routes; `/start/magi-2-intro` gone).
 
 ## 0. Since 2026-12-13 (read 2026-12-20)
 - **12-19** **Anime Studio** (script/manga/idea → anime scenes 3–45 s with sound; Anime Cast designs characters; MCP `/anime`). Models `animation_studio_video/_image/_location/_prop`. https://higgsfield.ai/blog/meet-higgsfield-anime-studio ; workflows/anime-studio.md

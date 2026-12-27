@@ -1,5 +1,12 @@
 # CHANGELOG — Higgsfield Suite
 
+## v4.3.0 — 2026-12-27 (weekly update: Genkai, Arena Zero Contest, Sound Effects skill)
+- Live catalog (free `models_explore`): 77 video (+1) and 64 image models. New: `genkai_video` (video to anime, 3–44 s, Kling 4.5). New digest `workflows/genkai.md`; models.md and SYSTEM-MAP updated.
+- WHATS-NEW: Dec 20–21 changelog items (Sound Effects skill, FLUX.3 Upscaler 60 s, Opus/Sonnet 5.6 in Supercomputer, Arena Code to Video) and the Arena Zero Contest (closes 2027-01-06).
+- blog-digest: 12 new posts (3 read in part, 9 UNVERIFIED by title). `/generate` route baseline refreshed (369 routes).
+- No price re-quotes this week (Genkai needs a real video to quote); price ladder unchanged. Workflows other than `/genkai` were not re-diffed.
+- `learnings/LEARNINGS.md` still empty; nothing promoted. CORE-RULES untouched.
+
 ## v4.2.0 — 2026-12-20 (weekly update: Seedance 2.6, Kling 4.5, Muse 2, Anime Studio)
 - Live catalog (free `models_explore`): 76 video (+5) and 64 image (+5) models. New: `seedance_2_6`, `seedance_2_6_flash`, `kling_4_5_preview`, `muse_video_2_0`, `animation_studio_video`; image `muse_image_2_0`, `nano_banana_3_layer_separation`, `animation_studio_image/location/prop`.
 - Free price quotes (10 s, 16:9): Seedance 2.6 70/160/280 credits (720p/1080p/4k), 2.6 Flash 30 (1080p), Kling 4.5 Preview 25 (1080p) and 10 (480p draft), Muse Video 2 10 (promo to Dec 22), Anime Studio 25 (1080p). Price ladder and TL;DR in MODEL-GUIDE updated.
